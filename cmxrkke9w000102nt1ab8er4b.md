@@ -3,6 +3,7 @@ title: "I Gave My Kindle a Second Life with Linux"
 datePublished: 2026-12-17T13:02:37.874Z
 cuid: cmxrkke9w000102nt1ab8er4b
 slug: i-gave-my-kindle-a-second-life-with-linux
+cover: https://cdn.hashnode.com/uploads/covers/56ee654dbcca2d711e191e2a/58d33154-be69-4644-9394-619acbc2e5e1.jpg
 ogImage: https://cdn.hashnode.com/uploads/og-images/56ee654dbcca2d711e191e2a/38a40680-78f6-48f5-9c60-08b98e5003e2.png
 tags: kindle, eink
 
