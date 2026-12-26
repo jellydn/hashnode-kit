@@ -3,6 +3,8 @@ title: "From a Frustrated Kindle Owner to an Open-Source Contributor"
 datePublished: 2026-12-26T15:01:29.862Z
 cuid: cmy4jrxck000007l59s925nsu
 slug: from-a-frustrated-kindle-owner-to-an-open-source-contributor
+cover: https://cdn.hashnode.com/uploads/covers/56ee654dbcca2d711e191e2a/dd212f33-317e-4fdd-8bb5-6f50233f2954.png
+tags: amp, kindle, inkwell, eink, verso
 
 ---
 
