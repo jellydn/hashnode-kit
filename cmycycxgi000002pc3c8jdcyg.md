@@ -45,7 +45,7 @@ Outside work, 2026 was a year of rediscovering simple pleasures.
 
 I went down the split mechanical keyboard path and ended up with two: the Corne46 and the Silakka54. Trying [layouts](https://kb.itman.fyi/) has become a small hobby that makes the working day more enjoyable.
 
-![](https://cdn.hashnode.com/uploads/covers/56ee654dbcca2d711e191e2a/a9fbe0ac-9d25-4971-b36f-850a8643f6be.png align="center")
+![](https://cdn.hashnode.com/uploads/covers/56ee654dbcca2d711e191e2a/e5c1bcb3-9be3-4919-bcda-72f58b7d7aa8.png align="center")
 
 I also bought two retro handhelds: the TrimUI Smart Pro and the MagicX Zero 28. The Zero 28 is the one I keep reaching for, because it fits in a pocket. It brings back childhood memories without asking for much space or time.
 
