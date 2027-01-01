@@ -9,7 +9,7 @@ cover: https://cdn.hashnode.com/uploads/covers/56ee654dbcca2d711e191e2a/454d7962
 
 The first day of a new year is a good time to slow down, look at the road so far, and think about what comes next.
 
-## Almost seven years, and a new beginning
+## Almost seven years in, and the work has changed
 
 After almost seven years at ACX, my professional journey has had its share of ups and downs: challenges, uncertainties, [achievements](https://acx.net/media-release/acx-ef-win-2024/), and a lot of lessons I did not expect.
 
