@@ -1,5 +1,5 @@
 ---
-title: "Hello 2027 !"
+title: "Hello 2027!"
 datePublished: 2027-01-01T12:11:53.816Z
 cuid: cmycycxgi000002pc3c8jdcyg
 slug: hello-2027
